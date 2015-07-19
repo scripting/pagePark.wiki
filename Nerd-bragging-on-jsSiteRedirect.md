@@ -14,9 +14,7 @@ How this works (the bragging part).
 
 2. There's a file called config.json in that folder. Here's what's in that file:
 
-{
-	"jsSiteRedirect": "'http://static.userland.com/userLandDiscussArchive/msg' + utils.padWithZeros (parsedUrl.pathname.split ('$') [1], 6) + '.html'"
-	}
+<code>{"jsSiteRedirect": "'http://static.userland.com/userLandDiscussArchive/msg' + utils.padWithZeros (parsedUrl.pathname.split ('$') [1], 6) + '.html'"}</code>
 
 3. When the request comes in, it notices there's a jsSiteRedirect element in the config.json, and it runs the script to determine the URL to redirect to. 
 
