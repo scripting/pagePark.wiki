@@ -4,7 +4,7 @@ First the demo.
 
 Click this link...
 
-http://discuss.userland.com/msgReader$2551
+<a href="http://discuss.userland.com/msgReader$2551">http://discuss.userland.com/msgReader$2551</a>
 
 It should redirect you to the correct place in the archive on static.userland.com.
 
